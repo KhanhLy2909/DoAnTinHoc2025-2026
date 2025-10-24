@@ -1,0 +1,7 @@
+D:\downloads\KhanhLy_DATH\bin\Debug\KhanhLy_DATH.exe.config
+D:\downloads\KhanhLy_DATH\bin\Debug\KhanhLy_DATH.exe
+D:\downloads\KhanhLy_DATH\bin\Debug\KhanhLy_DATH.pdb
+D:\downloads\KhanhLy_DATH\obj\Debug\KhanhLy_DATH.csproj.AssemblyReference.cache
+D:\downloads\KhanhLy_DATH\obj\Debug\KhanhLy_DATH.csproj.CoreCompileInputs.cache
+D:\downloads\KhanhLy_DATH\obj\Debug\KhanhLy_DATH.exe
+D:\downloads\KhanhLy_DATH\obj\Debug\KhanhLy_DATH.pdb
